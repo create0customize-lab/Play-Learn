@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "team-maheen",
+      "description": "Portrait of Maheen",
+      "imageUrl": "https://images.unsplash.com/photo-1592621385612-4d7129426394?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NTMyNTc1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "team-sangeetha",
+      "description": "Portrait of Sangeetha",
+      "imageUrl": "https://images.unsplash.com/photo-1646295404846-658322e343e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMGxlYWRlcnxlbnwwfHx8fDE3NjUzMDk2ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman leader"
+    },
+    {
+      "id": "team-saleem",
+      "description": "Portrait of Saleem",
+      "imageUrl": "https://images.unsplash.com/photo-1583195763986-0231686dcd43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjUzOTM4NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "team-karan",
+      "description": "Portrait of Karan",
+      "imageUrl": "https://images.unsplash.com/photo-1603575449096-da705f622102?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBkZXZlbG9wZXJ8ZW58MHx8fHwxNzY1MzM5MzAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man developer"
+    },
+    {
+      "id": "team-vidyadhar",
+      "description": "Portrait of Vidyadhar",
+      "imageUrl": "https://images.unsplash.com/photo-1530071698688-1e4c30e1ea52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjB0aGlua2luZ3xlbnwwfHx8fDE3NjUzODc1MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man thinking"
+    },
+    {
+      "id": "team-ashish",
+      "description": "Portrait of Ashish",
+      "imageUrl": "https://images.unsplash.com/photo-1496346129997-edf543bf4f93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjB0ZWNofGVufDB8fHx8MTc2NTMxNzE4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man tech"
+    },
+    {
+      "id": "team-ayaan",
+      "description": "Portrait of Ayaan",
+      "imageUrl": "https://images.unsplash.com/photo-1517817748493-49ec54a32465?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW4lMjB3cml0aW5nfGVufDB8fHx8MTc2NTQyMzgzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man writing"
+    }
+  ]
 }
